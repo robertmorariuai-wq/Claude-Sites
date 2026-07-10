@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr Azteca — Cuisine mexicaine traditionnelle à Montréal</title>
+<meta name="description" content="Mr Azteca, cantina mexicaine traditionnelle sur la Plaza St-Hubert à Montréal. Tacos al pastor, mole poblano, margaritas à l'hibiscus. Réservez votre table.">
+<meta property="og:title" content="Mr Azteca — La fiesta commence dès la porte">
+<meta property="og:description" content="Cuisine mexicaine traditionnelle, colorée et généreuse, au cœur de Montréal. Réservez votre place à la fiesta.">
+<meta name="theme-color" content="#23101F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23E4267C'/%3E%3Cpath d='M16 4l3 8 9 .5-7 5.5 2.5 9L16 21.5 8.5 27 11 18 4 12.5l9-.5z' fill='%23FFB43A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#cuisine">Aller au contenu</a>
+
+<!-- Loader -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__word">
+    <span>M</span><span>R</span><span class="sp"></span><span>A</span><span>Z</span><span>T</span><span>E</span><span>C</span><span>A</span>
+  </div>
+  <div class="loader__sub">la fiesta s'en vient…</div>
+</div>
+
+<!-- Papel picado garland — scroll progress -->
+<div class="garland" aria-hidden="true"></div>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- Nav -->
+<header class="nav">
+  <a class="nav__logo" href="#top">Mr <em>Azteca</em></a>
+  <nav class="nav__links" aria-label="Navigation principale">
+    <a href="#cuisine">La Cuisine</a>
+    <a href="#gout">Le Goût</a>
+    <a href="#menu">Le Menu</a>
+    <a href="#casa">La Casa</a>
+    <a class="btn" href="#reserver">Réserver</a>
+  </nav>
+  <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mnav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- Mobile nav — single elegant column -->
+<nav class="mnav" id="mnav" aria-label="Navigation mobile">
+  <a href="#cuisine">La Cuisine</a>
+  <a href="#gout">Le Goût</a>
+  <a href="#menu">Le Menu</a>
+  <a href="#reserver">Réserver</a>
+  <p class="mnav__foot">7349A, rue St-Hubert · Montréal</p>
+</nav>
+
+<main id="top">
+
+  <!-- HERO — cinéma scrubbé au scroll -->
+  <section class="hero" aria-label="Mr Azteca">
+    <div class="hero__media">
+      <video id="heroVideo" data-media="hero" muted playsinline preload="metadata" aria-hidden="true"></video>
+    </div>
+    <div class="hero__tint" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+      <p class="eyebrow">Cuisine mexicaine traditionnelle · Montréal</p>
+      <h1 class="hero__title"><span class="w w1">MR</span><span class="w w2">AZTECA</span></h1>
+      <p class="hero__tag">La fiesta commence dès la porte. <strong>Bienvenido a casa.</strong></p>
+      <div class="hero__cta"><a class="btn" href="#reserver">Réserver une table</a></div>
+    </div>
+
+    <div class="hero__cue" aria-hidden="true">
+      <span>Défiler</span>
+      <svg width="16" height="22" viewBox="0 0 16 22" fill="none"><path d="M8 1v18m0 0l-6-6m6 6l6-6" stroke="#FFF3DC" stroke-width="2.5" stroke-linecap="round"/></svg>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Tacos <i class="star">✶</i> Mole <i class="star">✶</i> Mezcal <i class="star">✶</i> Guacamole <i class="star">✶</i> Churros <i class="star">✶</i> Fiesta <i class="star">✶</i></span>
+    </div>
+  </div>
+
+  <div class="edge edge--crema" aria-hidden="true"></div>
+
+  <!-- LA CUISINE — manifesto -->
+  <section class="section cuisine" id="cuisine">
+    <div class="cuisine__grid">
+      <div>
+        <p class="eyebrow" data-reveal>Nuestra cocina</p>
+        <h2 class="h2">
+          <span class="line"><span>Une cuisine</span></span>
+          <span class="line"><span>qui <span class="hl">chante</span> fort.</span></span>
+        </h2>
+        <p class="lead" data-reveal>Chez Mr Azteca, chaque assiette sort de la cuisine comme un char allégorique&nbsp;: maïs nixtamalisé chaque matin, salsas pilées au molcajete, mole qui mijote deux jours entiers. Des recettes de famille venues de Puebla et d'Oaxaca, servies sur la Plaza St-Hubert — fort en couleur, fort en goût, fort tout court.</p>
+        <p class="cuisine__note" data-reveal data-delay="0.15">Aucun raccourci. Beaucoup d'amour.</p>
+      </div>
+
+      <div class="cuisine__stickers" aria-hidden="true">
+        <div class="sticker st-chili">
+          <svg viewBox="0 0 120 130"><path d="M62 22c-4-10 4-18 12-16-2 6 0 10 4 12" fill="none" stroke="#0A5C5E" stroke-width="7" stroke-linecap="round"/><path d="M74 20c14 4 20 18 16 38-5 26-26 54-56 62-12 3-16-4-8-10 22-16 34-38 36-58 1-12 2-26 12-32z" fill="#F2622E" stroke="#23101F" stroke-width="5" stroke-linejoin="round"/><path d="M70 34c8 10 6 28-2 44" fill="none" stroke="#FFB43A" stroke-width="5" stroke-linecap="round"/></svg>
+          <p class="sticker__label">¡pica rico!</p>
+        </div>
+        <div class="sticker st-lime">
+          <svg viewBox="0 0 130 130"><circle cx="65" cy="65" r="56" fill="#9EC94A" stroke="#23101F" stroke-width="5"/><circle cx="65" cy="65" r="44" fill="#FFF3DC"/><g fill="#9EC94A" stroke="#23101F" stroke-width="3"><path d="M65 26a39 39 0 0 1 33 19L65 65z"/><path d="M98 84a39 39 0 0 1-33 20V65z"/><path d="M32 84a39 39 0 0 1 0-39l33 20z"/></g></svg>
+          <p class="sticker__label">bien frais</p>
+        </div>
+        <div class="sticker st-sun">
+          <svg viewBox="0 0 150 150"><path d="M75 6l12 26 28-8-6 28 27 12-24 16 15 25-29 1-4 29-19-22-24 17 3-29-28-7 22-19-17-24 29 3z" fill="#FFB43A" stroke="#23101F" stroke-width="5" stroke-linejoin="round"/><circle cx="75" cy="75" r="26" fill="#E4267C" stroke="#23101F" stroke-width="5"/><path d="M66 72c2 3 4 3 6 0m8 0c2 3 4 3 6 0M68 84c5 4 10 4 15 0" fill="none" stroke="#23101F" stroke-width="4" stroke-linecap="round"/></svg>
+          <p class="sticker__label">hecho a mano</p>
+        </div>
+        <div class="sticker st-cactus">
+          <svg viewBox="0 0 100 130"><path d="M50 118V38c0-22 24-22 24-2v18c0 10-10 12-14 12" fill="none" stroke="#0F8B8D" stroke-width="14" stroke-linecap="round"/><path d="M50 118V58c0-14-22-16-22 0v6c0 8 8 10 12 10" fill="none" stroke="#0F8B8D" stroke-width="14" stroke-linecap="round"/><path d="M30 122h40" stroke="#23101F" stroke-width="7" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="edge edge--teal" aria-hidden="true"></div>
+
+  <!-- LE GOÛT — galerie horizontale -->
+  <section class="gout" id="gout">
+    <div class="gout__head">
+      <p class="eyebrow" data-reveal>El sabor</p>
+      <h2 class="h2" data-reveal>Quatre temps.<br>Zéro retenue.</h2>
+      <p class="lead" data-reveal>Un repas chez nous se déroule comme un petit film. Voici la bande-annonce — le vrai spectacle vous attend à table.</p>
+    </div>
+
+    <div class="gout__viewport">
+      <div class="gout__progress" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="gout__track">
+
+        <article class="panel">
+          <div class="panel__media"><video class="loop-video" data-media="tacos" muted playsinline loop preload="metadata" aria-hidden="true"></video></div>
+          <div class="panel__tint" aria-hidden="true"></div>
+          <div class="panel__body">
+            <p class="panel__num"><b>01</b> Para picar</p>
+            <h3 class="panel__title">Tacos al Pastor</h3>
+            <p class="panel__desc">Porc mariné à l'achiote, ananas rôti au feu, coriandre et oignon frais. Trois bouchées, zéro silence à la table.</p>
+            <div class="panel__chips"><span class="chip">fumé</span><span class="chip">acidulé</span><span class="chip">juteux</span></div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel__media"><video class="loop-video" data-media="mole" muted playsinline loop preload="metadata" aria-hidden="true"></video></div>
+          <div class="panel__tint" aria-hidden="true"></div>
+          <div class="panel__body">
+            <p class="panel__num"><b>02</b> Plato fuerte</p>
+            <h3 class="panel__title">Mole Poblano</h3>
+            <p class="panel__desc">Deux jours de mijotage, plus de trente ingrédients, du cacao au chile mulato. Une seule cuillère suffit pour comprendre.</p>
+            <div class="panel__chips"><span class="chip">cacao</span><span class="chip">épices</span><span class="chip">velours</span></div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel__media"><video class="loop-video" data-media="marg" muted playsinline loop preload="metadata" aria-hidden="true"></video></div>
+          <div class="panel__tint" aria-hidden="true"></div>
+          <div class="panel__body">
+            <p class="panel__num"><b>03</b> La cantina</p>
+            <h3 class="panel__title">Margarita de Jamaica</h3>
+            <p class="panel__desc">Fleur d'hibiscus, tequila blanco, lime fraîche et sel au piment sur le rebord. Elle brille presque dans le noir.</p>
+            <div class="panel__chips"><span class="chip">floral</span><span class="chip">vif</span><span class="chip">glacé</span></div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel__media"><video class="loop-video" data-media="churros" muted playsinline loop preload="metadata" aria-hidden="true"></video></div>
+          <div class="panel__tint" aria-hidden="true"></div>
+          <div class="panel__body">
+            <p class="panel__num"><b>04</b> El dulce</p>
+            <h3 class="panel__title">Churros con Cajeta</h3>
+            <p class="panel__desc">Frits à la minute, roulés dans le sucre-cannelle, noyés de caramel de chèvre. On ne partage pas. On en recommande.</p>
+            <div class="panel__chips"><span class="chip">croustillant</span><span class="chip">chaud</span><span class="chip">caramel</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee flip -->
+  <div class="marquee marquee--flip" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Fait maison <i class="star">✶</i> Maïs nixtamalisé <i class="star">✶</i> Salsas au molcajete <i class="star">✶</i> Terrasse d'été <i class="star">✶</i></span>
+    </div>
+  </div>
+
+  <div class="edge edge--crema" aria-hidden="true"></div>
+
+  <!-- LE MENU -->
+  <section class="section menu" id="menu">
+    <div class="section__head">
+      <p class="eyebrow" data-reveal>La carta</p>
+      <h2 class="h2" data-reveal>Le menu — court,<br>franc, fait maison.</h2>
+      <p class="menu__note" data-reveal>options sans gluten · salsas maison · prix en CAD</p>
+    </div>
+
+    <div class="menu__grid">
+      <div class="mcat">
+        <p class="mcat__tag">Antojitos</p>
+        <ul>
+          <li><span class="mitem__name">Guacamole al molcajete<span class="mitem__desc">avocat pilé minute, totopos chauds</span></span><span class="mitem__dots"></span><span class="mitem__price">14&nbsp;$</span></li>
+          <li><span class="mitem__name">Esquites<span class="mitem__desc">maïs grillé, mayo-lime, cotija, chile</span></span><span class="mitem__dots"></span><span class="mitem__price">9&nbsp;$</span></li>
+          <li><span class="mitem__name">Quesadilla fleur de courge<span class="mitem__desc">tortilla bleue, oaxaca fondant</span></span><span class="mitem__dots"></span><span class="mitem__price">13&nbsp;$</span></li>
+          <li><span class="mitem__name">Tostada de tinga<span class="mitem__desc">poulet chipotle, crème, laitue croquante</span></span><span class="mitem__dots"></span><span class="mitem__price">12&nbsp;$</span></li>
+        </ul>
+      </div>
+
+      <div class="mcat">
+        <p class="mcat__tag">Platos fuertes</p>
+        <ul>
+          <li><span class="mitem__name">Tacos al pastor (x3)<span class="mitem__desc">porc-achiote, ananas rôti, salsa verde</span></span><span class="mitem__dots"></span><span class="mitem__price">18&nbsp;$</span></li>
+          <li><span class="mitem__name">Mole poblano<span class="mitem__desc">poulet fermier, riz, sésame — 2 jours de mijotage</span></span><span class="mitem__dots"></span><span class="mitem__price">26&nbsp;$</span></li>
+          <li><span class="mitem__name">Cochinita pibil<span class="mitem__desc">porc confit à l'orange amère, oignons rosés</span></span><span class="mitem__dots"></span><span class="mitem__price">24&nbsp;$</span></li>
+          <li><span class="mitem__name">Pozole rojo du dimanche<span class="mitem__desc">bouillon guajillo, maïs cacahuazintle</span></span><span class="mitem__dots"></span><span class="mitem__price">19&nbsp;$</span></li>
+          <li><span class="mitem__name">Tamal oaxaqueño<span class="mitem__desc">vapeur en feuille de bananier, mole negro</span></span><span class="mitem__dots"></span><span class="mitem__price">16&nbsp;$</span></li>
+        </ul>
+      </div>
+
+      <div class="mcat">
+        <p class="mcat__tag">Dulces</p>
+        <ul>
+          <li><span class="mitem__name">Churros con cajeta<span class="mitem__desc">sucre-cannelle, caramel de chèvre</span></span><span class="mitem__dots"></span><span class="mitem__price">11&nbsp;$</span></li>
+          <li><span class="mitem__name">Flan de la abuela<span class="mitem__desc">vanille, caramel brûlé juste assez</span></span><span class="mitem__dots"></span><span class="mitem__price">10&nbsp;$</span></li>
+          <li><span class="mitem__name">Pastel tres leches<span class="mitem__desc">gâteau imbibé, cannelle, fruits</span></span><span class="mitem__dots"></span><span class="mitem__price">12&nbsp;$</span></li>
+        </ul>
+      </div>
+
+      <div class="mcat">
+        <p class="mcat__tag">Cantina</p>
+        <ul>
+          <li><span class="mitem__name">Margarita de Jamaica<span class="mitem__desc">hibiscus, tequila blanco, sel au piment</span></span><span class="mitem__dots"></span><span class="mitem__price">14&nbsp;$</span></li>
+          <li><span class="mitem__name">Paloma au mezcal<span class="mitem__desc">pamplemousse, mezcal fumé, lime</span></span><span class="mitem__dots"></span><span class="mitem__price">15&nbsp;$</span></li>
+          <li><span class="mitem__name">Agua fresca du jour<span class="mitem__desc">demandez à votre serveur·euse</span></span><span class="mitem__dots"></span><span class="mitem__price">6&nbsp;$</span></li>
+          <li><span class="mitem__name">Café de olla<span class="mitem__desc">cannelle, piloncillo, réconfort</span></span><span class="mitem__dots"></span><span class="mitem__price">5&nbsp;$</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="edge edge--cacao" aria-hidden="true"></div>
+
+  <!-- LA CASA -->
+  <section class="section casa" id="casa">
+    <div class="casa__bg" aria-hidden="true">
+      <video class="loop-video" data-media="hero" muted playsinline loop preload="metadata"></video>
+    </div>
+    <div class="casa__inner">
+      <p class="eyebrow" data-reveal>La casa</p>
+      <h2 class="h2" data-reveal>Ici, c'est chez vous.</h2>
+      <p class="lead" data-reveal>Papel picado au plafond, cumbia en sourdine, une salle qui sent le maïs grillé. Apportez votre appétit — on s'occupe du reste.</p>
+
+      <div class="casa__grid">
+        <div class="casa__card" data-reveal>
+          <h3>Adresse</h3>
+          <p>7349A, rue St-Hubert<br>Montréal, QC H2R 2N4<br><a href="https://maps.google.com/?q=7349A+rue+St-Hubert+Montréal+QC+H2R+2N4" target="_blank" rel="noopener">Itinéraire ↗</a></p>
+        </div>
+        <div class="casa__card" data-reveal data-delay="0.1">
+          <h3>Heures</h3>
+          <p>Mardi – Jeudi · 17h – 22h<br>Vendredi – Samedi · 17h – 23h<br>Dimanche · 11h – 21h (pozole&nbsp;!)</p>
+        </div>
+        <div class="casa__card" data-reveal data-delay="0.2">
+          <h3>Contact</h3>
+          <p><a href="tel:+14383873876">(438) 387-3876</a><br><a href="mailto:hola@mrazteca.ca">hola@mrazteca.ca</a><br><a href="#" rel="noopener">@mrazteca.mtl</a></p>
+        </div>
+      </div>
+
+      <p class="casa__stamp" data-reveal>Terrasse ouverte tout l'été — premier arrivé, premier margarita.</p>
+    </div>
+  </section>
+
+  <div class="edge edge--rosa" aria-hidden="true"></div>
+
+  <!-- RÉSERVER -->
+  <section class="section reserva" id="reserver">
+    <div class="reserva__inner">
+      <div>
+        <p class="eyebrow" data-reveal>Reserva</p>
+        <h2 class="h2" data-reveal>Réservez votre place à la fiesta.</h2>
+        <p class="reserva__pitch" data-reveal>Les tables partent vite le week-end — surtout la grande, sous le papel picado. Dites-nous quand, on garde la salsa au chaud.</p>
+        <ul class="reserva__perks" data-reveal>
+          <li><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#FFB43A" stroke="#23101F" stroke-width="2"/><path d="M6 10l3 3 5-6" fill="none" stroke="#23101F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Confirmation par courriel en quelques heures</li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#FFB43A" stroke="#23101F" stroke-width="2"/><path d="M6 10l3 3 5-6" fill="none" stroke="#23101F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Chips &amp; salsa offertes à l'arrivée</li>
+          <li><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#FFB43A" stroke="#23101F" stroke-width="2"/><path d="M6 10l3 3 5-6" fill="none" stroke="#23101F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Annulation libre jusqu'à 3h avant</li>
+        </ul>
+      </div>
+
+      <div class="ticket" data-reveal>
+        <div class="ticket__head">
+          <h3>Votre table</h3>
+          <span class="no">Nº&nbsp;MTL-001</span>
+        </div>
+        <form id="resaForm" novalidate>
+          <div class="f-grid">
+            <div class="f-field f-field--full">
+              <label for="f-name">Nom complet</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Frida K.">
+            </div>
+            <div class="f-field">
+              <label for="f-email">Courriel</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="vous@courriel.ca">
+            </div>
+            <div class="f-field">
+              <label for="f-tel">Téléphone</label>
+              <input id="f-tel" name="tel" type="tel" autocomplete="tel" placeholder="514 555 0123">
+            </div>
+            <div class="f-field">
+              <label for="f-date">Date</label>
+              <input id="f-date" name="date" type="date" required>
+            </div>
+            <div class="f-field">
+              <label for="f-time">Heure</label>
+              <select id="f-time" name="time" required>
+                <option value="17h00">17h00</option><option value="17h30">17h30</option>
+                <option value="18h00">18h00</option><option value="18h30">18h30</option>
+                <option value="19h00" selected>19h00</option><option value="19h30">19h30</option>
+                <option value="20h00">20h00</option><option value="20h30">20h30</option>
+                <option value="21h00">21h00</option><option value="21h30">21h30</option>
+              </select>
+            </div>
+            <div class="f-field f-field--full">
+              <label for="f-count">Convives</label>
+              <div class="stepper">
+                <button type="button" data-dir="down" aria-label="Moins de convives">−</button>
+                <input id="f-count" name="count" type="number" min="1" max="8" value="2" required>
+                <button type="button" data-dir="up" aria-label="Plus de convives">+</button>
+              </div>
+            </div>
+          </div>
+          <button class="btn" type="submit">Confirmer la réservation</button>
+          <p class="ticket__fine">Groupe de 9 et plus&nbsp;? Écrivez-nous&nbsp;: <a href="mailto:hola@mrazteca.ca">hola@mrazteca.ca</a></p>
+        </form>
+
+        <div class="ticket__done" role="status" aria-live="polite" tabindex="-1">
+          <h3>¡Nos vemos!</h3>
+          <p id="doneMsg"></p>
+          <span class="stamp">RÉSERVÉ ✶ MR AZTECA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="edge edge--cacao" aria-hidden="true"></div>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <p class="footer__big" aria-hidden="true">MR AZTECA ✶ MR AZTECA ✶</p>
+  <div class="footer__row">
+    <p>7349A, rue St-Hubert, Montréal</p>
+    <p><a href="mailto:hola@mrazteca.ca">hola@mrazteca.ca</a> · <a href="tel:+14383873876">(438) 387-3876</a></p>
+    <p><a href="#" rel="noopener">Instagram</a> · <a href="#" rel="noopener">TikTok</a></p>
+  </div>
+  <p class="footer__legal">© 2026 Mr Azteca. Recettes de famille, portions généreuses. Site conceptuel.</p>
+</footer>
+
+<div class="grain" aria-hidden="true"></div>
+
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/vendor/lenis.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
